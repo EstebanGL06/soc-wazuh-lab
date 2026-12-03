@@ -22,3 +22,12 @@ soc-wazuh-lab/
 │       └── local_decoder.xml        # Decodificadores personalizados
 ├── docs/                            # Evidencias y capturas del Dashboard y agentes
 └── README.md
+
+## Casos de uso implementados (`local_rules.xml`)
+
+* **Regla `100100` (Nivel 12 — MITRE `T1136.001`):** Detecta la creación de cuentas de usuario locales en endpoints Windows (`if_sid: 60109`).
+* **Regla `100101` (Nivel 12 — MITRE `T1098`):** Detecta la incorporación de usuarios a grupos locales en Windows (`if_sid: 60110`).
+
+### Evidencia de detección en Dashboard
+
+![Alertas personalizadas 100100 y 100101 en Wazuh](docs/alertas-persistencia.png)
